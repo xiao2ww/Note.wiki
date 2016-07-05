@@ -1,1 +1,1 @@
-Welcome to the Note wiki!
+* Welcome to the Note wiki!
